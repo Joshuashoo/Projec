@@ -337,7 +337,7 @@ document.getElementById("f").addEventListener("submit",function(ev){
   ev.preventDefault();
   var d=new FormData(ev.target);
   var body="From: "+d.get("n")+" ("+d.get("e")+")\n\n"+d.get("m");
-  location.href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("PROJEC enquiry from "+d.get("n"))+"&body="+encodeURIComponent(body);
+  location.href="mailto:"projecenterprise@gmail.com"?subject="+encodeURIComponent("PROJEC enquiry from "+d.get("n"))+"&body="+encodeURIComponent(body);
   document.getElementById("note").textContent="Your email app should open with the message ready to send.";
 });
 var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
